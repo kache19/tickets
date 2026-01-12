@@ -1,0 +1,8 @@
+{
+  "name": "GlobalEventix",
+  "description": "Secure worldwide ticketing platform with dual-channel delivery.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
